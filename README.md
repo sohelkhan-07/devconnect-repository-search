@@ -10,7 +10,7 @@ This project was built as part of the **DevConnect Verified Frontend Internship*
 
 ## Live Demo
 
-[Repository Explorer](https://repository-explorer-2026.netlify.app/)
+[Repository Explorer](https://repository-explorer-2026.vercel.app/)
 
 ---
 
